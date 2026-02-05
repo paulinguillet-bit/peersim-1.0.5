@@ -1,0 +1,145 @@
+Simulator: loading configuration
+ConfigProperties: File kademlia/example.cfg loaded.
+Simulator: starting experiment 0 invoking peersim.edsim.EDSimulator
+Random seed: 1769713417000
+
+
+
+EDSimulator: resetting
+Network: no node defined, using GeneralNode
+EDSimulator: running initializers
+- Running initializer init.0randlink: class peersim.dynamics.WireKOut
+- Running initializer init.1uniqueNodeID: class peersim.kademlia.CustomDistribution
+=== Marquage de 50 noeuds comme Sybils ===
+Sybil NodeId: 408912860863923180224032167350155939674969206 Distance XOR: 1069209099789906970225982618706769232451986
+Sybil NodeId: 408878805140053954688646510640505148077406327 Distance XOR: 1383645177934930933157936047929458720601491
+Sybil NodeId: 409212706360654098281208844384822597334100625 Distance XOR: 335163946776386904781972490467072038102901
+Sybil NodeId: 409526941990431350521628258623860741482933036 Distance XOR: 649087001256867927564140471272939499677384
+Sybil NodeId: 409122244184832837431711324392078343242747230 Distance XOR: 190150091106061005367320177988967748370618
+Sybil NodeId: 409704044047745385973576045198444429841894330 Distance XOR: 477421065953142207819278428231102152476254
+Sybil NodeId: 409540588003602814935172361368669126159568255 Distance XOR: 619107792824964672872514705601148581445787
+Sybil NodeId: 409309664748804193720736449009087984389142036 Distance XOR: 83036492941644807467806532245918773558256
+Sybil NodeId: 409333079428176996514055111198022371034790349 Distance XOR: 63022632970948113383171025288806277903401
+Sybil NodeId: 408413690750882312125598302676497745549864275 Distance XOR: 874884091821462827688848835872216954249399
+Sybil NodeId: 409325054960517865871198085550685034106622990 Distance XOR: 44497100581348105246588911639382892452330
+Sybil NodeId: 409016716100877564609149881689846653888482661 Distance XOR: 1140928919899849995170160239562607835005057
+Sybil NodeId: 409735261743631922420898880598259289315581742 Distance XOR: 508823399601748937503719769331424796381898
+Sybil NodeId: 409516983474930741017206786865188954021476166 Distance XOR: 639298832850464912057066909375314709559970
+Sybil NodeId: 409028394495116484195554040142404249251978164 Distance XOR: 1152388158657374641347569771471305719453264
+Sybil NodeId: 408654315884908507528241918207140724260063763 Distance XOR: 811195814087912539365500170148887146711031
+Sybil NodeId: 408522193334880411020884492563783060453812573 Distance XOR: 1027027893919003578040750115436843043677369
+Sybil NodeId: 409137443953982710588430455761785340833862900 Distance XOR: 259327108676719686747384463868390145235216
+Sybil NodeId: 409179978100310548559188151657398827953229073 Distance XOR: 301866570780807408479950809848476943909109
+Sybil NodeId: 408606659339615522040287008287230288224350767 Distance XOR: 763580597032700042976503615123729548804043
+Sybil NodeId: 408797239556011607396765572147714820859382886 Distance XOR: 1269901643215935781772878447199632579445122
+Sybil NodeId: 409465624919663352473157970165447955644252862 Distance XOR: 544334916181322643113504539629147370721114
+Sybil NodeId: 409425347082262591342536379848096556314806188 Distance XOR: 144298736865881315622483753898814840457800
+Sybil NodeId: 409726140165605418349252969681203666361304643 Distance XOR: 456003617514439755685210535746452797508519
+Sybil NodeId: 409293469144209044831227059741268338700915465 Distance XOR: 12798465555882962105748243009204053352173
+Sybil NodeId: 409085764613185822203344963490728857648431017 Distance XOR: 197355721667754283573297528272013652259405
+Sybil NodeId: 409540354375225042784373595804028191454872834 Distance XOR: 618660160681196161568697610982234947471590
+Sybil NodeId: 409228583330107068475592896598967310389168450 Distance XOR: 339690637399875750161104309004202580788390
+Sybil NodeId: 409546546634514237466332376133417252303419078 Distance XOR: 614501884969280025385762858168875255282466
+Sybil NodeId: 409693657342195198132177093344313641180280438 Distance XOR: 467390595773889467498820369832102610090898
+Sybil NodeId: 409256541792284604240718942331469219697769364 Distance XOR: 29981116924549733088680162096493436122736
+Sybil NodeId: 409554814448924397071302097621019503829482970 Distance XOR: 622578252904129606047880996207796131426366
+Sybil NodeId: 409466483187402824135769710406113701499160905 Distance XOR: 533949074576178007646751087702372195091629
+Sybil NodeId: 409442594531532878593495567336457587639949389 Distance XOR: 564654681415079913048195390422614620018089
+Sybil NodeId: 408672541875640992444496598504343877336790229 Distance XOR: 785483009037250534348656002620499575863601
+Sybil NodeId: 408547457130459711272762150631524199515348137 Distance XOR: 1020139034554788930423725891427170191659341
+Sybil NodeId: 408649977926298144662664519916323815551673803 Distance XOR: 806686509022198149566535484522770149353519
+Sybil NodeId: 409729536047496538072651798131715641835139251 Distance XOR: 448526247603127491601683530079098568523095
+Sybil NodeId: 408747489808446497665096429985953859799157092 Distance XOR: 1252264552388965260652320555107672922915968
+Sybil NodeId: 408813683519220260208916581695538927124955619 Distance XOR: 1275222459270824637015278937756816997501959
+Sybil NodeId: 408587495003517248714635783943133238062961703 Distance XOR: 700388282276206616803800513299892610292163
+Sybil NodeId: 409308890375036920785375928382007516915880242 Distance XOR: 82436206016743899169163517756432050281686
+Sybil NodeId: 408606047639223091593312482122623928708741916 Distance XOR: 762821188304612356080254931368979364755192
+Sybil NodeId: 409022999046411295094178172715886757377974863 Distance XOR: 1136018397221381862646099849551595702628267
+Sybil NodeId: 409157926138936506161082242366972080093010641 Distance XOR: 236806147653143974113205747150252935812917
+Sybil NodeId: 408860480119430660687274821953044039108033846 Distance XOR: 1321673627810449284088775340466566564507858
+Sybil NodeId: 408467958533568285182026451876526946801445153 Distance XOR: 929496354526919146486770027926423941637317
+Sybil NodeId: 409221754972979546897036931928143103781347017 Distance XOR: 343809804646620105527153756419767016002349
+Sybil NodeId: 408539766729188015678987096269489700907781931 Distance XOR: 1012173440587602641574085385476107407655631
+Sybil NodeId: 409370277580034493926226322378304607190187546 Distance XOR: 89799637821299853906718880934338450551806
+- Running initializer init.2statebuilder: class peersim.kademlia.StateBuilder
+[StateBuilder] Network size: 10000
+[StateBuilder] Random neighbors per node: 500
+[StateBuilder] Close neighbors per node: 200
+Wrong event probabilty in Turbulence class: the sum of PAR_IDLE, PAR_ADD and PAR_REM must be 1
+Turbolence: [p_idle=1,000000] [p_add=0,000000] [(min,max)=(2147483647,1)]
+EDSimulator: loaded controls [control.0traffic, control.2turbolenceAdd, control.3]
+Current time: 0
+[time=0]:[N=10000 current nodes UP] [D=0,000000 msg deliv] [Infinity min h] [NaN average h] [-Infinity max h] [2147483647 min l] [0 msec average l] [-2147483648 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 1 | Censored: 0 (0,00%) | Successful: 0 | Failed: 0
+[time=100000]:[N=10000 current nodes UP] [D=43,000000 msg deliv] [23,000000 min h] [27,348837 average h] [39,000000 max h] [1600 min l] [1893 msec average l] [2600 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 218 | Censored: 200 (91,74%) | Successful: 14 | Failed: 0
+[time=200000]:[N=10000 current nodes UP] [D=85,000000 msg deliv] [20,000000 min h] [26,811765 average h] [39,000000 max h] [1400 min l] [1849 msec average l] [2600 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 430 | Censored: 401 (93,26%) | Successful: 26 | Failed: 0
+[time=300000]:[N=10000 current nodes UP] [D=135,000000 msg deliv] [20,000000 min h] [26,696296 average h] [39,000000 max h] [1400 min l] [1844 msec average l] [2600 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 638 | Censored: 601 (94,20%) | Successful: 32 | Failed: 0
+[time=400000]:[N=10000 current nodes UP] [D=175,000000 msg deliv] [20,000000 min h] [26,702857 average h] [39,000000 max h] [1400 min l] [1845 msec average l] [2600 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 859 | Censored: 813 (94,64%) | Successful: 41 | Failed: 0
+[time=500000]:[N=10000 current nodes UP] [D=215,000000 msg deliv] [20,000000 min h] [26,753488 average h] [40,000000 max h] [1400 min l] [1850 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 1082 | Censored: 1035 (95,66%) | Successful: 42 | Failed: 0
+[time=600000]:[N=10000 current nodes UP] [D=253,000000 msg deliv] [20,000000 min h] [26,853755 average h] [40,000000 max h] [1400 min l] [1857 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 1307 | Censored: 1258 (96,25%) | Successful: 44 | Failed: 0
+[time=700000]:[N=10000 current nodes UP] [D=284,000000 msg deliv] [20,000000 min h] [26,813380 average h] [40,000000 max h] [1400 min l] [1854 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 1540 | Censored: 1490 (96,75%) | Successful: 47 | Failed: 0
+[time=800000]:[N=10000 current nodes UP] [D=319,000000 msg deliv] [20,000000 min h] [26,830721 average h] [40,000000 max h] [1400 min l] [1854 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 1772 | Censored: 1722 (97,18%) | Successful: 47 | Failed: 0
+[time=900000]:[N=10000 current nodes UP] [D=351,000000 msg deliv] [20,000000 min h] [26,800570 average h] [40,000000 max h] [1400 min l] [1853 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 2000 | Censored: 1948 (97,40%) | Successful: 47 | Failed: 0
+[time=1000000]:[N=10000 current nodes UP] [D=405,000000 msg deliv] [20,000000 min h] [26,718519 average h] [40,000000 max h] [1400 min l] [1847 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 2204 | Censored: 2152 (97,64%) | Successful: 48 | Failed: 0
+[time=1100000]:[N=10000 current nodes UP] [D=447,000000 msg deliv] [20,000000 min h] [26,675615 average h] [40,000000 max h] [1400 min l] [1845 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 2420 | Censored: 2367 (97,81%) | Successful: 49 | Failed: 0
+[time=1200000]:[N=10000 current nodes UP] [D=487,000000 msg deliv] [20,000000 min h] [26,694045 average h] [40,000000 max h] [1400 min l] [1846 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 2640 | Censored: 2586 (97,95%) | Successful: 49 | Failed: 0
+[time=1300000]:[N=10000 current nodes UP] [D=529,000000 msg deliv] [20,000000 min h] [26,693762 average h] [40,000000 max h] [1400 min l] [1846 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 2860 | Censored: 2808 (98,18%) | Successful: 49 | Failed: 0
+[time=1400000]:[N=10000 current nodes UP] [D=561,000000 msg deliv] [20,000000 min h] [26,655971 average h] [40,000000 max h] [1400 min l] [1844 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 3087 | Censored: 3034 (98,28%) | Successful: 49 | Failed: 0
+[time=1500000]:[N=10000 current nodes UP] [D=596,000000 msg deliv] [20,000000 min h] [26,642617 average h] [40,000000 max h] [1400 min l] [1844 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 3320 | Censored: 3264 (98,31%) | Successful: 50 | Failed: 0
+[time=1600000]:[N=10000 current nodes UP] [D=638,000000 msg deliv] [20,000000 min h] [26,656740 average h] [42,000000 max h] [1400 min l] [1845 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 3533 | Censored: 3477 (98,41%) | Successful: 51 | Failed: 0
+[time=1700000]:[N=10000 current nodes UP] [D=680,000000 msg deliv] [20,000000 min h] [26,652941 average h] [42,000000 max h] [1400 min l] [1845 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 3760 | Censored: 3703 (98,48%) | Successful: 53 | Failed: 0
+[time=1800000]:[N=10000 current nodes UP] [D=727,000000 msg deliv] [20,000000 min h] [26,651994 average h] [42,000000 max h] [1400 min l] [1845 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 3969 | Censored: 3908 (98,46%) | Successful: 56 | Failed: 0
+[time=1900000]:[N=10000 current nodes UP] [D=763,000000 msg deliv] [20,000000 min h] [26,659240 average h] [42,000000 max h] [1400 min l] [1845 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 4187 | Censored: 4125 (98,52%) | Successful: 58 | Failed: 0
+[time=2000000]:[N=10000 current nodes UP] [D=789,000000 msg deliv] [20,000000 min h] [26,643853 average h] [42,000000 max h] [1400 min l] [1844 msec average l] [2800 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 4429 | Censored: 4365 (98,55%) | Successful: 59 | Failed: 0
+[time=2100000]:[N=10000 current nodes UP] [D=839,000000 msg deliv] [20,000000 min h] [26,733015 average h] [44,000000 max h] [1400 min l] [1850 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 4642 | Censored: 4578 (98,62%) | Successful: 59 | Failed: 0
+[time=2200000]:[N=10000 current nodes UP] [D=872,000000 msg deliv] [20,000000 min h] [26,717890 average h] [44,000000 max h] [1400 min l] [1849 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 4880 | Censored: 4816 (98,69%) | Successful: 59 | Failed: 0
+[time=2300000]:[N=10000 current nodes UP] [D=902,000000 msg deliv] [20,000000 min h] [26,707317 average h] [44,000000 max h] [1400 min l] [1848 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 5105 | Censored: 5041 (98,75%) | Successful: 60 | Failed: 0
+[time=2400000]:[N=10000 current nodes UP] [D=949,000000 msg deliv] [20,000000 min h] [26,689146 average h] [44,000000 max h] [1400 min l] [1847 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 5314 | Censored: 5251 (98,81%) | Successful: 60 | Failed: 0
+[time=2500000]:[N=10000 current nodes UP] [D=986,000000 msg deliv] [20,000000 min h] [26,682556 average h] [44,000000 max h] [1400 min l] [1846 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 5538 | Censored: 5470 (98,77%) | Successful: 63 | Failed: 0
+[time=2600000]:[N=10000 current nodes UP] [D=1023,000000 msg deliv] [20,000000 min h] [26,680352 average h] [44,000000 max h] [1400 min l] [1846 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 5764 | Censored: 5696 (98,82%) | Successful: 63 | Failed: 0
+[time=2700000]:[N=10000 current nodes UP] [D=1061,000000 msg deliv] [20,000000 min h] [26,669180 average h] [44,000000 max h] [1400 min l] [1845 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 5993 | Censored: 5924 (98,85%) | Successful: 64 | Failed: 0
+[time=2800000]:[N=10000 current nodes UP] [D=1105,000000 msg deliv] [20,000000 min h] [26,659729 average h] [44,000000 max h] [1400 min l] [1844 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 6210 | Censored: 6144 (98,94%) | Successful: 64 | Failed: 0
+[time=2900000]:[N=10000 current nodes UP] [D=1149,000000 msg deliv] [20,000000 min h] [26,698869 average h] [44,000000 max h] [1400 min l] [1847 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 6432 | Censored: 6365 (98,96%) | Successful: 64 | Failed: 0
+[time=3000000]:[N=10000 current nodes UP] [D=1189,000000 msg deliv] [20,000000 min h] [26,723297 average h] [44,000000 max h] [1400 min l] [1849 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 6653 | Censored: 6584 (98,96%) | Successful: 65 | Failed: 0
+[time=3100000]:[N=10000 current nodes UP] [D=1232,000000 msg deliv] [20,000000 min h] [26,713474 average h] [44,000000 max h] [1400 min l] [1849 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 6864 | Censored: 6794 (98,98%) | Successful: 65 | Failed: 0
+[time=3200000]:[N=10000 current nodes UP] [D=1273,000000 msg deliv] [20,000000 min h] [26,719560 average h] [44,000000 max h] [1400 min l] [1850 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 7082 | Censored: 7012 (99,01%) | Successful: 65 | Failed: 0
+[time=3300000]:[N=10000 current nodes UP] [D=1316,000000 msg deliv] [20,000000 min h] [26,683131 average h] [44,000000 max h] [1400 min l] [1847 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 7298 | Censored: 7229 (99,05%) | Successful: 65 | Failed: 0
+[time=3400000]:[N=10000 current nodes UP] [D=1363,000000 msg deliv] [20,000000 min h] [26,693324 average h] [44,000000 max h] [1400 min l] [1848 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 7506 | Censored: 7437 (99,08%) | Successful: 65 | Failed: 0
+[time=3500000]:[N=10000 current nodes UP] [D=1396,000000 msg deliv] [20,000000 min h] [26,722779 average h] [44,000000 max h] [1400 min l] [1849 msec average l] [3000 max l]
+[SYBIL STATS] Normal nodes: 9950 | Sybil nodes: 50 | Target searches: 7737 | Censored: 7667 (99,10%) | Successful: 66 | Failed: 0
+[EXPORT] Distribution exportée à nodes_distribution.csv
+EDSimulator: queue is empty, quitting at time 3599980

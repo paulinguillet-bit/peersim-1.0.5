@@ -1,0 +1,21 @@
+
+═════════════════════════════════════════════════════════════
+         RESUME DE L'ATTAQUE SYBIL - STATISTIQUES FINALES
+═════════════════════════════════════════════════════════════
+
+📊 RECHERCHES CIBLEES:
+   • Total: 7786
+   • Censurees (succes): 0
+   • Reussies (echec attaque): 7782
+   • Taux de censure: 0.00%
+
+🌐 COMPOSITION DU RESEAU (FINAL):
+   • Noeuds normaux: 10000
+   • Noeuds Sybils: 0
+   • Ratio Sybil: 0.00%
+
+⏱️  PERFORMANCE (FINAL):
+   • Hops moyen: 26.71
+   • Latence: 1848 ms
+
+═════════════════════════════════════════════════════════════
